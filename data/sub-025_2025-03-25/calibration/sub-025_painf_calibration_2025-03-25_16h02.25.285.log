@@ -1,0 +1,3 @@
+30.0869 	DEPRECATION 	'1.0000, 1.0000, 1.0000' is not a valid rgb color
+30.1239 	DEPRECATION 	RatingScale: custom marker has no draw() method
+30.2424 	DEPRECATION 	RatingScale: custom marker has no draw() method
